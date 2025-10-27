@@ -1,1 +1,1 @@
-# AWS-S3-for-hosting-website
+# AWS-S3-for-Static Website Hosting
